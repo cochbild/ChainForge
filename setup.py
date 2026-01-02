@@ -22,7 +22,7 @@ setup(
         "flask_cors",
         "requests",
         "platformdirs",
-        "urllib3==1.26.6",
+        "urllib3==2.6.0",
         "openai",
         "cryptography",
         "mistune>=2.0",  # for LLM response markdown parsing

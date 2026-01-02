@@ -3,7 +3,7 @@ flask[async]
 flask_cors
 requests
 openai
-urllib3==1.26.6
+urllib3==2.6.0
 mistune>=2.0
 platformdirs
 cryptography
